@@ -51,8 +51,8 @@ export function TerritoriesPage() {
   return (
     <div className="p-6">
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-slate-900 mb-2">Territory Management</h1>
-        <p className="text-slate-600">Manage sales territories and assignments</p>
+        <h1 className="text-2xl font-bold text-slate-900 mb-2">Ground Force Territory Management</h1>
+        <p className="text-slate-600">Manage warehouse sales territories and assignments</p>
       </div>
       
       {/* Territory Map Card */}

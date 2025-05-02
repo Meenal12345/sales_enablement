@@ -33,7 +33,7 @@ import { ChevronDown, Filter, Phone, MapPin, Mail, MoreVertical } from "lucide-r
 
 export function LeadDashboardPage() {
   // Fetch leads data
-  const { data: leads = [], isLoading } = useQuery({ 
+  const { data: leads = [], isLoading } = useQuery<Lead[]>({ 
     queryKey: ['/api/leads'],
   });
   
@@ -103,8 +103,11 @@ export function LeadDashboardPage() {
   };
   
   // Format date
-  const formatDate = (dateString: string | null) => {
+  const formatDate = (dateString: string | null | Date) => {
     if (!dateString) return "Never";
+    if (dateString instanceof Date) {
+      return dateString.toLocaleDateString();
+    }
     return new Date(dateString).toLocaleDateString();
   };
   

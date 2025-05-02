@@ -83,8 +83,8 @@ export function AnalyticsPage() {
   return (
     <div className="p-6">
       <div className="mb-6">
-        <h1 className="text-2xl font-bold text-slate-900 mb-2">Analytics Dashboard</h1>
-        <p className="text-slate-600">Track performance and lead conversion metrics</p>
+        <h1 className="text-2xl font-bold text-slate-900 mb-2">Ground Force Analytics</h1>
+        <p className="text-slate-600">Track warehouse performance and lead conversion metrics</p>
       </div>
       
       {/* Time Range Selector */}
