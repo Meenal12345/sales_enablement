@@ -41,43 +41,33 @@ export function Sidebar({ user, isMobile = false }: SidebarProps) {
       <div className="py-4">
         <ul>
           <li className="mb-1">
-            <Link href="/">
-              <a className={`flex items-center px-4 py-3 ${isMapActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
-                <MapPinned className="h-5 w-5 mr-2" />
-                <span>Map View</span>
-              </a>
+            <Link href="/" className={`flex items-center px-4 py-3 ${isMapActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
+              <MapPinned className="h-5 w-5 mr-2" />
+              <span>Map View</span>
             </Link>
           </li>
           <li className="mb-1">
-            <Link href="/dashboard">
-              <a className={`flex items-center px-4 py-3 ${isDashboardActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
-                <LayoutDashboard className="h-5 w-5 mr-2" />
-                <span>Lead Dashboard</span>
-              </a>
+            <Link href="/dashboard" className={`flex items-center px-4 py-3 ${isDashboardActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
+              <LayoutDashboard className="h-5 w-5 mr-2" />
+              <span>Lead Dashboard</span>
             </Link>
           </li>
           <li className="mb-1">
-            <Link href="/territories">
-              <a className={`flex items-center px-4 py-3 ${isTerritoriesActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
-                <Building2 className="h-5 w-5 mr-2" />
-                <span>Territories</span>
-              </a>
+            <Link href="/territories" className={`flex items-center px-4 py-3 ${isTerritoriesActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
+              <Building2 className="h-5 w-5 mr-2" />
+              <span>Territories</span>
             </Link>
           </li>
           <li className="mb-1">
-            <Link href="/analytics">
-              <a className={`flex items-center px-4 py-3 ${isAnalyticsActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
-                <BarChart3 className="h-5 w-5 mr-2" />
-                <span>Analytics</span>
-              </a>
+            <Link href="/analytics" className={`flex items-center px-4 py-3 ${isAnalyticsActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
+              <BarChart3 className="h-5 w-5 mr-2" />
+              <span>Analytics</span>
             </Link>
           </li>
           <li className="mb-1">
-            <Link href="/settings">
-              <a className={`flex items-center px-4 py-3 ${isSettingsActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
-                <Settings className="h-5 w-5 mr-2" />
-                <span>Settings</span>
-              </a>
+            <Link href="/settings" className={`flex items-center px-4 py-3 ${isSettingsActive ? 'text-primary bg-blue-50 border-r-4 border-primary' : 'text-slate-600 hover:bg-gray-100'}`}>
+              <Settings className="h-5 w-5 mr-2" />
+              <span>Settings</span>
             </Link>
           </li>
         </ul>
