@@ -22,17 +22,17 @@ import { MapPin, Users } from "lucide-react";
 
 export function TerritoriesPage() {
   // Get territories
-  const { data: territories = [], isLoading } = useQuery({ 
+  const { data: territories = [], isLoading } = useQuery<Territory[]>({ 
     queryKey: ['/api/territories'],
   });
   
   // Get users
-  const { data: users = [] } = useQuery({ 
+  const { data: users = [] } = useQuery<User[]>({ 
     queryKey: ['/api/me'],
   });
   
   // Get leads to count by territory
-  const { data: leads = [] } = useQuery({ 
+  const { data: leads = [] } = useQuery<Lead[]>({ 
     queryKey: ['/api/leads'],
   });
   
