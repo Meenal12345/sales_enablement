@@ -32,7 +32,7 @@ export function Header({ onAddLead, onSearch }: HeaderProps) {
           </div>
           <Input
             type="text"
-            placeholder="Search warehouses..."
+            placeholder="Search Ground Force warehouses..."
             className="pl-10 pr-4 w-64"
             onChange={handleSearchChange}
           />

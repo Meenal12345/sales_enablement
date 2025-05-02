@@ -34,7 +34,7 @@ export function Sidebar({ user, isMobile = false }: SidebarProps) {
           <div className="bg-primary p-2 rounded-md">
             <MapPinned className="text-white h-5 w-5" />
           </div>
-          <span className="text-xl font-bold text-slate-800">SalesMapper</span>
+          <span className="text-xl font-bold text-slate-800">Ground Force</span>
         </div>
       </div>
 
